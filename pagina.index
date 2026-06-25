@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizador de Fiverr</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body, html {
+            width: 100%;
+            height: 100%;
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        header {
+            background-color: #1dbf73; /* El color verde característico de Fiverr */
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            z-index: 10;
+        }
+        .container {
+            flex: 1;
+            width: 100%;
+            height: 100%;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        Mi Sitio Web - Freelancer en Fiverr
+    </header>
+
+    <div class="container">
+        <!-- El iframe carga la página que especificaste a pantalla completa -->
+        <iframe src="https://go.fiverr.com/visit/?bta=122558&brand=fiverrcpa&landingPage=https%253A%252F%252Fes.pro.fiverr.com%252Ffreelancers%252Fgingerwriter%253Fref_ctx_id%253D9fc3861b2088492193534df637ed7155%2526expertises%253Dtype%25253Aleaf_cat_id%25252Cid%25253A2767%25252CparentId%25253A163%25257Ctype%25253Askill%25252Cid%25253A617fa67b0565f07789006c80%25252CparentId%25253Anull%25257Ctype%25253Askill%25252Cid%25253A617fa63c0565f07789005a0c%25252CparentId%25253Anull%25257Ctype%25253Askill%25252Cid%25253A617fa6440565f07789005c51%25252CparentId%25253Anull%2526gigs%253Did%25253A126653475%25252Cpckg_id%25253A1%25257Cid%25253A415860173%25252Cpckg_id%25253A1%2526imp_id%253D46d11560-44bb-4fe5-b1c2-78e1f5b43029%2526source%253Dexpert_listings_page%2526ad_key%253D8d4c1f5f-d856-40aa-ad0d-9dde9e6c1e01" 
+                allowfullscreen>
+        </iframe>
+    </div>
+
+</body>
+</html>
